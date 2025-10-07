@@ -1,8 +1,21 @@
-import React from "react"; //This defines a component, Home, that, when placed in the app, shows the text “page”.
+import HeaderBox from '@/components/HeaderBox'
 
-const Home = () => {
+const Home=() => {
+    const loggedIn = {firstName: "Aysha"};
     return (
-        <div>page</div>
+        <section className="home">
+            <div className="home-content">
+                <header className="home-header">
+                    <HeaderBox 
+                        type="greeting"
+                        title="Welcome"
+                        user = {loggedIn?.firstName || 'Guest'}
+                        subtext="Access and manage your account and 
+                        transactions efficiently."
+                    />
+                </header> 
+            </div>
+        </section>
     )
 }
 
