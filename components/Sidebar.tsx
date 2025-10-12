@@ -14,14 +14,13 @@ SiderbarProps) => {
         <nav className="flex
         flex-col gap-4">
             <Link href="/"
-            className="mb-12 cursor-pointer items-center gap-2">
+            className="mb-12 flex cursor-pointer items-center gap-2">
                 <Image
                 src="/icons/logo.svg"
                 width={34}
                 height={34}
                 alt = "Horizon logo"
-                className="size-[24px]
-                max-xl:size-14"
+                className="size-[24px] max-xl:size-14"
                 />
                 <h1
                 className="sidebar-logo">
@@ -40,7 +39,7 @@ SiderbarProps) => {
                     <Link href={item.
                     route} key={item.label}
                         className={cn
-                        ('sidebar-link', {
+                        ('mobilenav-sheet_close w-full-lg', {
                         'bg-bank-gradient' :
                         isActive })}
                     >
@@ -63,7 +62,10 @@ SiderbarProps) => {
                 </Link>
             )
         })}
+
+        USER
         </nav>
+        FOOTER
     </section>
   )
 }
